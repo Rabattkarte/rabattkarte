@@ -9,12 +9,12 @@
 ### :trophy: My Badge Wallet
 
 <!--START_SECTION:badges-->
-[<img src="https://images.credly.com/size/80x80/images/439c971f-01d1-4633-aa6c-5570457403d6/blob" alt="HashiCorp Certified: Terraform Authoring and Operations Advanced" width="80" height="80">](https://www.credly.com/badges/7190d94c-f08d-4007-87f9-b92f045b5c9a)
-[<img src="https://images.credly.com/size/80x80/images/6f614b71-3f2e-488e-8b29-71e90d4dbf80/blob" alt="HashiCorp Certified: Terraform Associate (004)" width="80" height="80">](https://www.credly.com/badges/982a5f4b-9e88-4fc7-b323-3554f5932739)
+[<img src="https://images.credly.com/size/80x80/images/c52bbf97-6ac5-474b-be01-39406218005b/blob" alt="HashiCorp Certified: Terraform Authoring and Operations Advanced" width="80" height="80">](https://www.credly.com/badges/7190d94c-f08d-4007-87f9-b92f045b5c9a)
+[<img src="https://images.credly.com/size/80x80/images/72960b6b-e9b7-4055-a89a-947b9fbf958f/blob" alt="HashiCorp Certified: Terraform Associate (004)" width="80" height="80">](https://www.credly.com/badges/982a5f4b-9e88-4fc7-b323-3554f5932739)
 [<img src="https://images.credly.com/size/80x80/images/8b8ed108-e77d-4396-ac59-2504583b9d54/cka_from_cncfsite__281_29.png" alt="CKA: Certified Kubernetes Administrator" width="80" height="80">](https://www.credly.com/badges/00a873b1-c4b1-4b5d-b4b0-9da4257d646b)
 [<img src="https://images.credly.com/size/80x80/images/cc8adc83-1dc6-4d57-8e20-22171247e052/blob" alt="CKAD: Certified Kubernetes Application Developer" width="80" height="80">](https://www.credly.com/badges/0e7cee9c-8955-426f-b80b-42b7c689b761)
-[<img src="https://images.credly.com/size/80x80/images/0dc62494-dc94-469a-83af-e35309f27356/blob" alt="HashiCorp Certified: Terraform Associate (003)" width="80" height="80">](https://www.credly.com/badges/37e8fb06-b1ea-4838-bdc9-538efc94ada8)
-[<img src="https://images.credly.com/size/80x80/images/cd038261-9d1c-4792-bc62-3a3b5bda175c/blob" alt="HashiCorp Certified: Terraform Associate (002)" width="80" height="80">](https://www.credly.com/badges/ecc5c6c7-6756-456c-afe5-8b5b65f14dac)
+[<img src="https://images.credly.com/size/80x80/images/6727cc49-654e-4d0d-8f17-0baa5e1be7f1/blob" alt="HashiCorp Certified: Terraform Associate (003)" width="80" height="80">](https://www.credly.com/badges/37e8fb06-b1ea-4838-bdc9-538efc94ada8)
+[<img src="https://images.credly.com/size/80x80/images/d98ebbc2-1e29-408e-b6c2-07d3116cd10f/blob" alt="HashiCorp Certified: Terraform Associate (002)" width="80" height="80">](https://www.credly.com/badges/ecc5c6c7-6756-456c-afe5-8b5b65f14dac)
 [<img src="https://images.credly.com/size/80x80/images/00634f82-b07f-4bbd-a6bb-53de397fc3a6/image.png" alt="AWS Certified Cloud Practitioner" width="80" height="80">](https://www.credly.com/badges/337e9f61-f74f-43ab-a2c6-5a969211ebb9)
 [<img src="https://images.credly.com/size/80x80/images/0e284c3f-5164-4b21-8660-0d84737941bc/image.png" alt="AWS Certified Solutions Architect – Associate" width="80" height="80">](https://www.credly.com/badges/1231f36f-b2d6-4f38-b11d-9c3db00760af)
 [<img src="https://images.credly.com/size/80x80/images/a09d8ccf-ffbd-4a3a-b68b-02c0a6fff756/Terraform-on-IBM-Cloud.png" alt="Terraform on IBM Cloud" width="80" height="80">](https://www.credly.com/badges/5c788b71-0372-4752-aa8b-f56de2893605)
