@@ -10,7 +10,7 @@ jobs:
   sync:
     runs-on: ubuntu-latest
     steps:
-      - uses: ShoGinn/credly-readme@v1
+      - uses: Rabattkarte/credly-readme@9ad5dc0ef3fc094ce61dd7cee1428a0437a39aaa # fix: select working Credly badge images
         with:
           # Provide your Credly username here
           username: nils-fahldieck
