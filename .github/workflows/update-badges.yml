@@ -2,8 +2,8 @@ name: Sync badges
 on:
   workflow_dispatch:
   schedule:
-    # Runs daily at 4:17 AM UTC
-    - cron: "17 4 * * *"
+    # Runs every six hours at 17 minutes past the hour (UTC)
+    - cron: "17 */6 * * *"
 permissions:
   contents: write
 jobs:
