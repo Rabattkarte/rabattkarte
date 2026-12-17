@@ -1,20 +1,16 @@
-name: Update Badges
-
+name: Sync badges
 on:
+  workflow_dispatch:
   schedule:
-    # Runs daily at 2 AM UTC
-    - cron: "0 2 * * *"
-  workflow_dispatch: # Allow manual runs
-
+    # Runs daily at 4:17 AM UTC
+    - cron: "17 4 * * *"
+permissions:
+  contents: write
 jobs:
-  update-badges:
-    name: Update README with Credly Badges
+  sync:
     runs-on: ubuntu-latest
-    permissions:
-      contents: write
     steps:
-      - name: Update Badges
-        uses: Joibel/badge-readme@fix-badge-size  # TODO: back to pemtajo/badge-readme once upstream merges the sizing fix
+      - uses: ShoGinn/credly-readme@v1
         with:
-          CREDLY_USER: nils-fahldieck # ${{ github.actor }} # Uses your GitHub username
-          NUMBER_LAST_BADGES: 0 # Show last 10 badges (0 = all)
+          # Provide your Credly username here
+          username: nils-fahldieck
