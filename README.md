@@ -9,6 +9,7 @@
 ### :trophy: My Badge Wallet
 
 <!--START_SECTION:badges-->
+<a href="https://www.credly.com/badges/b4af7c95-d383-4151-8448-e7e9faf3b785/public_url"><img src="https://images.credly.com/images/df4fe6f4-2060-45d4-9a09-160688785dbc/IBM_Bob_TS_Intermediate.png" alt="IBM Bob Intermediate" width="80" height="80"></a>
 <a href="https://www.credly.com/badges/7c9f8184-51c3-480f-b91a-e1f8741dbd60/public_url"><img src="https://images.credly.com/images/27229ffb-2c79-4041-8240-f01d2aa8a28d/blob" alt="HashiCorp Certified: Terraform Infrastructure Engineer Professional (002)" width="80" height="80"></a>
 <a href="https://www.credly.com/badges/5c788b71-0372-4752-aa8b-f56de2893605/public_url"><img src="https://images.credly.com/images/a09d8ccf-ffbd-4a3a-b68b-02c0a6fff756/Terraform-on-IBM-Cloud.png" alt="Terraform on IBM Cloud" width="80" height="80"></a>
 <a href="https://www.credly.com/badges/c5ff3a65-945a-444a-8dd3-48a61c0e377d/public_url"><img src="https://images.credly.com/size/80x80/images/49292429-4a1c-4b8e-bec1-31938002522f/Vault_20Technical_20Sales_20Intermediate.png" alt="Vault Technical Sales Intermediate" width="80" height="80"></a>
